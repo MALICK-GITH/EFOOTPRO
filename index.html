@@ -6,177 +6,195 @@
 <title>LES ÉLITES EFOOTPRO</title>
 
 <style>
+:root{
+  --bg:#0b1220;
+  --card:#142033;
+  --card2:#1b2a44;
+  --green:#22c55e;
+  --line: rgba(255,255,255,.6);
+}
+
+*{box-sizing:border-box;}
+
 body{
-    margin:0;
-    font-family: 'Segoe UI', sans-serif;
-    background: linear-gradient(135deg,#0f172a,#020617);
-    color:white;
+  margin:0;
+  padding:30px 15px;
+  font-family:Arial, sans-serif;
+  background:linear-gradient(135deg,#0f172a,#020617);
+  color:white;
 }
 
-header{
-    text-align:center;
-    padding:30px 10px;
-    background:linear-gradient(90deg,#16a34a,#22c55e);
-    font-weight:bold;
-    font-size:28px;
-    letter-spacing:1px;
-}
-
-.container{
-    max-width:900px;
-    margin:auto;
-    padding:20px;
+h1{
+  text-align:center;
+  color:var(--green);
 }
 
 .section{
-    margin-top:30px;
+  margin-top:40px;
 }
 
-.section h2{
-    border-left:5px solid #22c55e;
-    padding-left:10px;
-    color:#22c55e;
+.bracket{
+  display:flex;
+  justify-content:center;
+  gap:60px;
+  margin-top:40px;
+  overflow-x:auto;
+}
+
+.round{
+  display:flex;
+  flex-direction:column;
+  gap:40px;
+  position:relative;
+}
+
+.round-title{
+  text-align:center;
+  font-weight:bold;
+  margin-bottom:10px;
 }
 
 .match{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    background:#1e293b;
-    padding:15px;
-    border-radius:10px;
-    margin:10px 0;
-    transition:0.3s;
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  position:relative;
+  padding-right:40px;
 }
 
-.match:hover{
-    background:#334155;
-    transform:scale(1.02);
-}
-
-.score{
-    font-weight:bold;
-    font-size:18px;
+.player{
+  background:linear-gradient(180deg,var(--card),var(--card2));
+  padding:10px 15px;
+  border-radius:8px;
+  min-width:220px;
+  display:flex;
+  justify-content:space-between;
+  font-weight:bold;
+  border:1px solid rgba(255,255,255,.1);
 }
 
 .winner{
-    background:linear-gradient(90deg,#15803d,#16a34a);
+  border:1px solid var(--green);
+  box-shadow:0 0 8px rgba(34,197,94,.5);
 }
 
-.pending{
-    opacity:0.8;
+.tag{
+  background:rgba(255,255,255,.1);
+  padding:3px 8px;
+  border-radius:5px;
 }
 
-.badge{
-    background:#22c55e;
-    padding:4px 8px;
-    border-radius:6px;
-    font-size:12px;
-    margin-left:10px;
+.match::after{
+  content:"";
+  position:absolute;
+  right:10px;
+  top:50%;
+  width:30px;
+  height:2px;
+  background:var(--line);
+}
+
+.match::before{
+  content:"";
+  position:absolute;
+  right:10px;
+  top:25%;
+  width:2px;
+  height:50%;
+  background:var(--line);
 }
 
 footer{
-    text-align:center;
-    padding:20px;
-    opacity:0.6;
-    font-size:14px;
+  margin-top:50px;
+  text-align:center;
+  opacity:.7;
+  font-size:14px;
 }
 </style>
 </head>
 
 <body>
 
-<header>
-🏆 LES ÉLITES EFOOTPRO – TOURNOI OFFICIEL
-</header>
+<h1>🏆 LES ÉLITES EFOOTPRO</h1>
 
-<div class="container">
+<div class="bracket">
 
-<div class="section">
-<h2>1er Tour - Résultats</h2>
+<!-- 1ER TOUR -->
+<div class="round">
+<div class="round-title">1er Tour</div>
 
-<div class="match winner">
-<span>Nāruto jr</span>
-<span class="score">3 - 0</span>
-<span>Deku <span class="badge">Éliminé</span></span>
+<div class="match">
+  <div class="player winner">
+    <span>nouroundinne</span>
+    <span class="tag">7</span>
+  </div>
+  <div class="player">
+    <span>ousbi</span>
+    <span class="tag">4</span>
+  </div>
 </div>
 
-<div class="match pending">
-<span>nouroundinne</span>
-<span class="score">VS</span>
-<span>ousbi</span>
+<div class="match">
+  <div class="player winner">
+    <span>Nāruto jr</span>
+    <span class="tag">3</span>
+  </div>
+  <div class="player">
+    <span>Deku</span>
+    <span class="tag">0</span>
+  </div>
 </div>
 
-<div class="match pending">
-<span>ZAH JR</span>
-<span class="score">VS</span>
-<span>Lorenzo Jr</span>
+<div class="match">
+  <div class="player"><span>ZAH JR</span><span class="tag">VS</span></div>
+  <div class="player"><span>Lorenzo Jr</span><span class="tag">VS</span></div>
 </div>
 
-<div class="match pending">
-<span>Ahmed</span>
-<span class="score">VS</span>
-<span>Ålàdj€B-13</span>
+<div class="match">
+  <div class="player"><span>Ahmed</span><span class="tag">VS</span></div>
+  <div class="player"><span>Ålàdj€B-13</span><span class="tag">VS</span></div>
 </div>
 
-<div class="match pending">
-<span>Djeliany Samar</span>
-<span class="score">VS</span>
-<span>Kablan Joseph</span>
+<div class="match">
+  <div class="player"><span>Djeliany Samar</span><span class="tag">VS</span></div>
+  <div class="player"><span>Kablan Joseph</span><span class="tag">VS</span></div>
 </div>
 
-<div class="match pending">
-<span>MH Zano</span>
-<span class="score">VS</span>
-<span>Mr Coulibaly</span>
+<div class="match">
+  <div class="player"><span>MH Zano</span><span class="tag">VS</span></div>
+  <div class="player"><span>Mr Coulibaly</span><span class="tag">VS</span></div>
 </div>
 
-<div class="match pending">
-<span>Doumsy</span>
-<span class="score">VS</span>
-<span>Fally Kaniell Bakayoko</span>
+<div class="match">
+  <div class="player"><span>Doumsy</span><span class="tag">VS</span></div>
+  <div class="player"><span>Fally Kaniell Bakayoko</span><span class="tag">VS</span></div>
 </div>
 
-<div class="match pending">
-<span>Le Chercheur</span>
-<span class="score">VS</span>
-<span>le proverbe africain</span>
+<div class="match">
+  <div class="player"><span>Le Chercheur</span><span class="tag">VS</span></div>
+  <div class="player"><span>le proverbe africain</span><span class="tag">VS</span></div>
 </div>
 
-<div class="match pending">
-<span>Mourlaye</span>
-<span class="score">VS</span>
-<span>Rayouse Time</span>
+<div class="match">
+  <div class="player"><span>Mourlaye</span><span class="tag">VS</span></div>
+  <div class="player"><span>Rayouse Time</span><span class="tag">VS</span></div>
 </div>
 
-<div class="match pending">
-<span>The King</span>
-<span class="score">VS</span>
-<span>BEN BLOOM</span>
+<div class="match">
+  <div class="player"><span>The King</span><span class="tag">VS</span></div>
+  <div class="player"><span>BEN BLOOM</span><span class="tag">VS</span></div>
 </div>
 
-<div class="match pending">
-<span>EL Hassan Fofana</span>
-<span class="score">VS</span>
-<span>Moilime</span>
+<div class="match">
+  <div class="player"><span>EL Hassan Fofana</span><span class="tag">VS</span></div>
+  <div class="player"><span>Moilime</span><span class="tag">VS</span></div>
 </div>
 
-<div class="match pending">
-<span>ahmedouatt</span>
-<span class="score">VS</span>
-<span>SOLITAIRE HACK 🇨🇮</span>
+<div class="match">
+  <div class="player"><span>ahmedouatt</span><span class="tag">VS</span></div>
+  <div class="player"><span>SOLITAIRE HACK 🇨🇮</span><span class="tag">VS</span></div>
 </div>
 
-</div>
-
-<div class="section">
-<h2>Règles</h2>
-<ul>
-<li>⏳ 24h pour jouer</li>
-<li>📸 Capture obligatoire</li>
-<li>⚽ Égalité = prolongation</li>
-<li>🤝 Respect & Fair-play</li>
-</ul>
 </div>
 
 </div>
